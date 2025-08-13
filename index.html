@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Perfect Phone Plan — Find the best MVNO on your network</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📶</text></svg>">
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6898ae21fcd547192ddde9dc/1j2a6gd42';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+<style>
+  :root{
+    --bg:#0b1020; --panel:#0f172a; --muted:#94a3b8; --text:#e2e8f0; --brand:#22c55e; --brand-2:#38bdf8;
+    --card:#0b1224; --border:#1f2a44; --chip:#0d1b34; --danger:#ef4444; --ok:#22c55e;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    --radius:18px;
+  }
+  * { box-sizing:border-box }
+  html,body { margin:0; padding:0; background:linear-gradient(180deg, #050814 0%, #0b1020 100%); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  a { color:inherit; text-decoration:none }
+  header { position:sticky; top:0; z-index:30; backdrop-filter:saturate(180%) blur(10px); background:rgba(5,8,20,.7); border-bottom:1px solid var(--border); }
+  .wrap { max-width:1200px; margin:0 auto; padding:0 16px; }
+  .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+  .brand { display:flex; gap:10px; align-items:center; font-weight:800; letter-spacing:.2px; }
+  .logo { width:34px; height:34px; display:grid; place-items:center; border-radius:10px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); box-shadow:var(--shadow); }
+  .navlinks { display:flex; gap:18px; font-size:14px; color:var(--muted); }
+  .cta { padding:10px 16px; border-radius:12px; background:linear-gradient(135deg, var(--brand), #16a34a); color:#03130a; font-weight:700; border:0; cursor:pointer; }
+  .ghost { background:#0f172a; color:var(--text); border:1px solid var(--border); }
+
+  .hero { padding:56px 0 22px; text-align:center; }
+  .eyebrow { display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; border:1px solid var(--border); background:rgba(56,189,248,.08); color:var(--brand-2); font-size:12px; }
+  h1 { margin:14px auto 10px; font-size: clamp(28px, 4vw, 44px); line-height:1.1; letter-spacing:-.02em; max-width:900px; }
+  .sub { color:var(--muted); font-size: clamp(14px, 2.2vw, 18px); margin:0 auto 26px; max-width:800px; }
+
+  .panel { background:linear-gradient(180deg, #0f162c 0%, #0a1228 100%); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); }
+  .finder { margin:24px auto 26px; padding:18px; display:grid; gap:14px; }
+  @media(min-width:860px){ .finder{ grid-template-columns: repeat(4, 1fr); align-items:end; } }
+
+  label { display:block; font-size:12px; color:var(--muted); margin-bottom:6px; }
+  select, input[type="text"], input[type="number"] {
+    width:100%; padding:12px 12px; border:1px solid var(--border); background:#0b1224; color:var(--text); border-radius:12px; outline:none;
+  }
+
+  .row { display:grid; gap:14px; }
+  @media(min-width:640px){ .row{ grid-template-columns: repeat(2, 1fr); } }
+
+  .actions { display:flex; gap:10px; }
+  .btn { padding:12px 14px; border-radius:12px; font-weight:700; cursor:pointer; border:1px solid var(--border); background:#0b1224; color:var(--text); }
+  .btn.primary { background:linear-gradient(135deg, var(--brand), #16a34a); color:#041309; border:0; }
+  .btn.secondary { background:#0b1224; }
+  .note { font-size:12px; color:var(--muted); margin-top:8px; }
+
+  .resultsWrap { margin: 10px auto 60px; display:grid; gap:18px; }
+  .toolsbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; }
+  .chip { padding:8px 12px; border-radius:999px; background:var(--chip); border:1px solid var(--border); color:var(--muted); font-size:12px; cursor:pointer; }
+  .chip.active { background:rgba(34,197,94,.12); color:#86efac; border-color:rgba(34,197,94,.35); }
+
+  .grid { display:grid; gap:16px; }
+  @media(min-width:860px){ .grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px; display:flex; flex-direction:column; gap:12px; }
+  .topline { display:flex; justify-content:space-between; gap:10px; align-items:center; }
+  .plan { font-weight:800; letter-spacing:.2px; }
+  .net { font-size:12px; color:var(--muted); padding:6px 10px; border-radius:999px; background:rgba(56,189,248,.1); border:1px solid var(--border); }
+  .price { font-size:26px; font-weight:900; }
+  .muted { color:var(--muted); font-size:13px; }
+  .badges { display:flex; gap:8px; flex-wrap:wrap; }
+  .badge { font-size:11px; padding:6px 8px; border-radius:999px; border:1px solid var(--border); background:#0d1b34; color:#cbd5e1; }
+  .ok { color:#86efac; }
+  .warn { color:#fbbf24; }
+  .danger { color:#fca5a5; }
+
+  footer { border-top:1px solid var(--border); color:var(--muted); padding:24px 0 60px; }
+  .tiny { font-size:12px; line-height:1.4; }
+  :focus-visible { outline:2px solid var(--brand-2); outline-offset:2px; border-radius:8px; }
+
+  #dev-tests { display:none; margin:20px auto; max-width:1200px; }
+  #dev-tests pre { background:#0b1224; border:1px solid var(--border); border-radius:12px; padding:12px; color:#cbd5e1; overflow:auto; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><div class="logo">📶</div><span>My Perfect Phone Plan</span></div>
+    <nav class="navlinks" aria-label="Primary">
+      <a href="#finder">Find a Plan</a>
+      <a href="speedtest.html">Speed Test</a>
+      <a href="https://myperfectphoneplan.com/coverage.html">Coverage</a> <!-- changed from #coverage -->
+      <a href="#faq">FAQ</a>
+      <button class="cta ghost" onclick="document.querySelector('#signup')?.scrollIntoView({behavior:'smooth'})">Get Updates</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow">MVNO Finder • Save in 30 seconds</span>
+    <h1>Stop overpaying your carrier. <br/>Switch to an MVNO on the <em>same network</em> for less.</h1>
+    <p class="sub">We match you to plans on Verizon, AT&amp;T, and T-Mobile networks — with transparent deprioritization, hotspot limits, and true 12-month costs.</p>
+	
+  </section>
+
+  <!-- FINDER -->
+  <section id="finder" class="panel finder" aria-label="Plan Finder">
+    <div>
+      <label for="carrier">Your current carrier</label>
+      <select id="carrier" aria-label="Current carrier">
+        <option value="Verizon">Verizon</option>
+        <option value="AT&T">AT&amp;T</option>
+        <option value="T-Mobile">T-Mobile</option>
+        <option value="Other">Other / Not sure</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="zip">ZIP code</label>
+      <input id="zip" type="text" inputmode="numeric" pattern="[0-9]*" placeholder="e.g., 63141" />
+    </div>
+
+    <div>
+      <label for="data">Monthly data need</label>
+      <select id="data">
+        <option value="Infinity">Unlimited</option>
+        <option value="50">50+ GB</option>
+        <option value="35">35 GB</option>
+        <option value="30" selected>30 GB</option>
+        <option value="25">25 GB</option>
+        <option value="20">20 GB</option>
+        <option value="15">15 GB</option>
+        <option value="10">10 GB</option>
+        <option value="5">5 GB</option>
+        <option value="2">2 GB</option>
+        <option value="1">1 GB</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="currentPrice">What are you paying now? ($/mo)</label>
+      <input id="currentPrice" type="number" min="0" step="0.01" placeholder="e.g., 45" />
+    </div>
+
+    <div class="actions">
+      <button class="btn" type="button" onclick="resetFilters()">Reset</button>
+      <button class="btn primary" type="button" onclick="runMatch()">Find My Plan</button>
+    </div>
+    <div class="note">Enter your current monthly bill to see savings per plan.</div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="resultsWrap" id="results">
+    <div class="toolsbar">
+      <div class="chips" role="tablist" aria-label="Sort and filters">
+        <button class="chip active" id="sortPrice" onclick="setSort('price')">Sort: Price</button>
+        <button class="chip" id="sortSpeed" onclick="setSort('speed')">Sort: Speed</button>
+        <button class="chip" id="filtUnlimited" onclick="toggleFilter('unlimited')">Unlimited</button>
+        <button class="chip" id="filtHotspot" onclick="toggleFilter('hotspot')">Hotspot</button>
+      </div>
+      <div class="small" id="countLbl">0 matches</div>
+    </div>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section class="panel" id="coverage" style="padding:18px; margin: 10px 0 40px;">
+    <div class="tiny" style="opacity:.8">Coverage heatmap coming soon.</div>
+  </section>
+
+  <section id="signup" class="panel" style="padding:18px; margin-bottom:60px;">
+    <div class="row">
+      <div>
+        <h3 style="margin:8px 0 0;">Get price-drop alerts</h3>
+        <p class="tiny">We’ll email you when your network gets cheaper. (Hook up email service later.)</p>
+      </div>
+      <div class="actions" style="align-items:center;">
+        <input id="email" type="text" placeholder="you@example.com" aria-label="Email" />
+        <button class="btn primary" onclick="fakeSubscribe()">Notify Me</button>
+      </div>
+    </div>
+    <div id="emailMsg" class="tiny" style="margin-top:8px;"></div>
+  </section>
+
+  <section id="dev-tests" class="wrap">
+    <details>
+      <summary class="tiny">Dev tests</summary>
+      <pre id="testlog"></pre>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap tiny">© <span id="yr"></span> My Perfect Phone Plan • Built for MVNO switching • <a href="#" style="color:inherit">Privacy</a> • <a href="#" style="color:inherit">Terms</a></div>
+</footer>
+
+<script>
+// ---------------- TOOL DATA & HELPERS ----------------
+const MVNO_URL = {
+  "Visible":"https://www.visible.com","Spectrum":"https://www.spectrum.com/mobile",
+  "Cricket":"https://www.cricketwireless.com","Consumer Cellular":"https://www.consumercellular.com",
+  "Xfinity Mobile":"https://www.xfinity.com/mobile","Total Wireless":"https://www.totalbyverizon.com",
+  "Tracfone":"https://www.tracfone.com","US Mobile":"https://www.usmobile.com","Ting Mobile":"https://ting.com/mobile",
+  "Twigby Mobile":"https://www.twigby.com","Red Pocket":"https://www.redpocket.com","Credo":"https://www.credomobile.com",
+  "Affinity Cellular":"https://www.affinitycellular.com","Lyca Mobile":"https://www.lycamobile.us",
+  "Mint Mobile":"https://www.mintmobile.com","H2O Wireless":"https://www.h2owirelessnow.com","h20 wireless":"https://www.h2owirelessnow.com",
+  "Boost Mobile":"https://www.boostmobile.com","Metro by T-Mobile":"https://www.metrobyt-mobile.com","PureTalk":"https://www.puretalk.com",
+  "FreedomPop":"https://www.freedompop.com","Tello":"https://www.tello.com","Ultra Mobile":"https://www.ultramobile.com",
+  "Google Fi":"https://fi.google.com","Simple Mobile":"https://www.simplemobile.com"
+};
+
+const DATA_TSV = `carrier_name	plan_name	monthly_price	data_amount	hotspot_data	network_towers	features	contract_type	is_unlimited	priority_data
+Visible	Base Plan	25	unlimited	unlimited	verizon	Unlimited 5g Data,Unlimited Talk and Text,Unlimited Hotspot at 5mbps,Unlimited Talk and Text from US to Mexico and Canada	prepaid	TRUE	
+Visible	+ 	35	unlimited	unlimited	verizon	Unlimited Premium 5G Ultraband, Unlimited Talk and Text, Unlimited Hotspot at 10 mbps, Unlimited Talk and Text from US to Mexico and Canada, 2GB roaming data in Mexico and Canada	prepaid	TRUE	
+Visible	+ Pro 	45	unlimited	unlimited	verizon	Up to 4k Streaming Video Quality, Unlimited Hotspot at 15 mbps, Calling to 85+ Countries and Unlimited Texting in 200+ Countries, 2GB Data Roaming in Canada and Mexico	prepaid	TRUE	
+Spectrum	Unlimited	30	unlimited	unlimited	verizon	Unlimited 5G data, Unlimited Hotspot, Unlimited Talk and Text	postpaid	TRUE	30
+Spectrum	Unlimited Plus	40	unlimited	unlimited	verizon	Anytime Upgrade, Unlimited Talk, Text, and Data, Reduced speeds at 50 GB, 10GB high-speed hotspot, Free international texting from US and while abroad, Free roaming in 180+ countries, 2000 monthly minutes per line of calling to Canada and Mexico	postpaid	TRUE	50
+Cricket	Sensible	35	10GB	0	att	10GB high-speed data, Unlimited Talk and Text, Includes standard call and text features and 5G access	prepaid		
+Cricket	Select Unlimited	40	Unlimited	0	att	Unlimited Talk, Text, and Data, International Calling and Text to Canada and Mexico, Standard Features and 5G Access	prepaid	TRUE	
+Cricket	Smart Unlimited Plan	50	unlimited	15GB	att	Unlimited Talk, Text, and Data, 15GB high-speed hotspot, 100GB cloud storage via myPhotoVault, Includes Calling, Texting, and Roaming in Canada and Mexico, International Texting to 200+ Countries, Standard Call Features and 5G	prepaid	TRUE	
+Cricket	Supreme Unlimited Plan	55	Unlimited	50GB	att	Unlimited Talk, Text, and Data, 50GB mobile hotspot, 150GB cloud storage, Free HBO Max Basic with ads, International Texting to 200+ Countries, Calling, Text, and Roaming in Canada and Mexico, Standard Features and 5G Access	prepaid	TRUE	
+Consumer Cellular	Basic Plan	20	1GB	0	att	Unlimited Talk and Text	postpaid		
+Consumer Cellular	Unlimited Talk/Text – 5GB	25	5GB	0	att	5G Access,Unlimited Talk and Text,US/ Canada/ Mexico Calling	postpaid		
+Consumer Cellular	Unlimited Talk/Text – 10GB	35	10GB	0	att	5G Access,Unlimited Talk and Text,US/ Canada/Mexico Calling	postpaid		
+Consumer Cellular	Unlimited Talk/Text – 20GB	45	20GB	0	att	5G Access,Unlimited Talk and Text,US/Canada/Mexico Calling	postpaid		
+Consumer Cellular	AARP Unlimited Data (50GB High-Speed)	50	unlimited	0	att	5G Access,Unlimited Talk and Text,Us/Canada/Mexico Calling	postpaid	TRUE	50
+Xfinity Mobile	Unlimited	40	unlimited	unlimited	verizon	480p Streaming,5G Access,Unlimited Talk and Text,Unlimited Data	postpaid	TRUE	30GB
+Xfinity Mobile	Unlimited Plus	50	unlimited	100gb	verizon	Unlimited Talk and Text, 4k Streaming, 5G Access	postpaid	TRUE	50GB
+Total Wireless	Base Unlimited	40	unlimited	5GB 	verizon	Unlimited Talk and Text, Unlimited Data, Up to 480p Video	prepaid	TRUE	
+Total Wireless	Total 5G Unlimited	55	unlimited	15gb	verizon	Unlimited Talk and Text, Access to 5G, Standard Features	prepaid	TRUE	
+Total Wireless	Total 5G + Unlimited	60	unlimited	unlimited 	verizon	Unlimited Data, Talk, and Text, Unlimited Hotspot at 5mbps speeds, 5G Wideband Access, Up to 1080p streaming	prepaid	TRUE	
+Tracfone	Basic	15	1gb 	0	verizon	5G Access, Up to 480p streaming	prepaid		
+Tracfone	Value	20	4gb 	0	verizon	Unlimited Talk and Text, Up to 480p Streaming, Access to 5g	prepaid		
+Tracfone	Popular	25	10gb	0	verizon	Unlimited Talk and Text, Up to 480p steaming, 5G Access	prepaid		
+US Mobile	Unlimited Flex	17.5	unlimited	5 GB	verizon	Unlimited Talk/Text, international calling/texting, 480p Streaming		TRUE	
+US Mobile	Unlimited Starter	22.5	unlimited	20 GB	verizon	Unlimited high speed data, Unlimited Talk/Text international calling/texting, 720p Streaming		TRUE	35 gb
+US Mobile	Unlimited Premium	32.5	unlimited	unlimited	verizon	Unlimited priority speed data, Unlimited Talk/Text international calling/texting, 4k Streaming		TRUE	10 gb
+Ting Mobile	Set 5	25	5gb		verizon	Unlimited Talk + Text, Nationwide LTE + 5G Coverage, Data can be used as hotspot	postpaid		
+Ting Mobile	Set 12	35	12gb	8gb 	verizon	Unlimited Talk + Text, Nationwide LTE + 5G Coverage	postpaid		
+Ting Mobile	Unlimited	45	unlimited	12gb	verizon	5G Access, Unlimited Talk and Text, US/ Canada/ Mexico Calling	postpaid	TRUE	22gb
+Ting Mobile	Ollo Unlimited Pro	55	unlimited	18gb	verizon	5G Access, Unlimited Talk and Text, US/ Canada/Mexico Calling	postpaid	TRUE	35gb
+Twigby Mobile	2GB 	15	2gb		verizon	5G Access, Unlimited Talk and Text, US/Canada/Mexico Calling	postpaid		
+Twigby Mobile	5GB	20	5gb		verizon	5G Access,Unlimited Talk and Text, US/Canada/Mexico Calling	postpaid		
+Twigby Mobile	10GB	25	10gb		verizon	480p Streaming, 5G Access, Unlimited Talk and Text, Unlimited Data	postpaid		
+Twigby Mobile	unlimited	35	unlimited		verizon	Unlimited Talk and Text, 4k Streaming,5G Access	postpaid	TRUE	20gb
+Red Pocket	Essentials	10	1gb	0	verizon	5G Access, Unlimited Talk and Text, US/ Canada/ Mexico Calling	prepaid		
+Red Pocket	Plus	20	10gb	0	verizon	5G Access, Unlimited Talk and Text, US/ Canada/Mexico Calling	prepaid		10gb
+Red Pocket	Premium	30	unlimited	5 GB	verizon	5G Access, Unlimited Talk and Text, US/Canada/Mexico Calling	prepaid	TRUE	50gb
+Red Pocket	Elite	40	unlimited	20 GB	verizon	5G Access, Unlimited Talk and Text, US/Canada/Mexico Calling	prepaid	TRUE	50gb
+Lyca Mobile	Unlimited Plus	49	unlimited	0	t-mobile	unlimited talk & text, unlimited intl. talk & text to 100 countries	prepaid	TRUE	40gb
+Lyca Mobile	Unlimited Pro	29.5	unlimited	0	t-mobile	unlimited talk & text, unlimited intl. talk & text to 100 countries	prepaid	TRUE	60gb
+Mint Mobile	5GB	15	5GB	0	t-mobile	Unlimited Talk + Text, 480p streaming	prepaid		
+Mint Mobile	15GB	20	15GB	0	t-mobile	Unlimited Talk + Text, 480p streaming	prepaid		
+Mint Mobile	20GB	25	20GB	0	t-mobile	Unlimited Talk + Text, 480p streaming	prepaid		
+Mint Mobile	unlimited	30	unlimited	10GB	t-mobile	Unlimited Talk + Text, 480p streaming	prepaid		35gb
+Boost Mobile	Unlimited	25	Unlimited	0	t-mobile	30GB premium data	prepaid	TRUE	30GB
+Boost Mobile	Unlimited+	50	Unlimited	12GB	t-mobile	40GB premium data, 12GB hotspot, Global Talk & Text	prepaid	TRUE	40gb
+Boost Mobile	Unlimited Premium	60	Unlimited	30GB	t-mobile	50GB premium data, 30GB hotspot, Global Talk & Text	prepaid	TRUE	50gb
+Metro by T-Mobile	Unlimited	40	Unlimited	0	t-mobile	Unlimited talk + text, Unlimited 5G data, T-Mobile Tuesdays	prepaid		
+Ultra Mobile	Ultra Unlimited	49	unlimited	10GB	t-mobile	Unlimited Talk + Text, 5GB Mexico Data Roaming Pass monthly	prepaid		
+Google Fi	Unlimited Essentials	35	unlimited	0	t-mobile	Unlimited Talk + Text, Google VPN	prepaid		30gb
+Google Fi	Unlimited Premium	65	unlimited	50GB	t-mobile	Unlimited Talk + Text, Canada/Mexico data, VPN, perks	prepaid		100gb
+Red Pocket	Essentials	10	1gb	0	at&t	Unlimited talk + text + data, 1 GB premium data	prepaid		
+Red Pocket	Premium	30	unlimited	5 GB	at&t	Unlimited Talk/Text + 5G data, 50 GB premium data	prepaid	TRUE	30gb
+PureTalk	10GB Plan	30	10GB	5GB	at&t	No contract, roaming credit	prepaid		
+PureTalk	Unlimited (20GB HS)	55	Unlimited	20GB	at&t	20GB premium data	prepaid	TRUE	20GB
+H2O Wireless	Unlimited Plan	60	Unlimited	5GB	at&t	Intl talk credit + roaming credit	prepaid	TRUE	40gb`;
+
+function normNet(s=''){
+  s=String(s).toLowerCase().replace(/\s+/g,'');
+  if(s.includes('verizon')) return 'Verizon';
+  if(s.includes('att')||s.includes('at&t')) return 'AT&T';
+  if(s.includes('tmobile')||s.includes('t-mobile')) return 'T-Mobile';
+  return 'Any';
+}
+function toBool(x){ return String(x).toLowerCase()==='true'||x===true }
+function toNum(x){ const n=parseFloat(String(x).replace(/[^\d.]/g,'')); return isNaN(n)?0:n }
+function parseGBAmount(s){ if(!s) return 0; s=String(s).toLowerCase(); if(s.includes('unlimited')) return Infinity; const m=s.match(/(\d+(?:\.\d+)?)\s*gb/); return m?parseFloat(m[1]):0; }
+function currency(n){ return `$${Number(n).toFixed(2).replace(/\.00$/,'')}` }
+
+function parseDelimited(text){
+  if(!text.trim()) return [];
+  const delim = text.includes('\t')?'\t':','; const rows=text.split(/\r?\n/).filter(r=>r.trim().length);
+  const head=rows[0].split(delim).map(h=>h.trim().toLowerCase()); const idx=k=>head.findIndex(h=>h.replace(/\s+/g,'_')===k);
+  const out=[];
+  for(let i=1;i<rows.length;i++){
+    const raw=rows[i].split(delim);
+    const g=k=>raw[idx(k)]??'';
+    const carrier=(g('carrier_name')||g('carrier')).toString().trim();
+    const plan=(g('plan_name')||g('plan')).toString().trim();
+    if(!carrier||!plan) continue;
+    const monthly=toNum(g('monthly_price'));
+    const dataAmount=(g('data_amount')||'').toString().trim().toLowerCase();
+    const hotspot=(g('hotspot_data')||'').toString().trim();
+    const features=(g('features')||'').toString().trim();
+    const contract=(g('contract_type')||'prepaid').toString().trim();
+    let isUnlimited=toBool(g('is_unlimited')); if(!isUnlimited && /unlimited/i.test(dataAmount)) isUnlimited=true;
+    const priority=toNum(g('priority_data')||g('priority')||'');
+    const network=normNet(g('network_towers')||g('network')||carrier);
+    const dataGB=parseGBAmount(dataAmount);
+    const esim=/\besim\b/i.test(features) || /\besim\b/i.test(plan);
+    let deprio='Always deprioritized vs postpaid';
+    if(priority>0) deprio=`${priority} GB premium data`;
+    out.push({
+      name: carrier + ' — ' + plan,
+      carrier_name: carrier,
+      plan_name: plan,
+      network,
+      price: monthly,
+      unlimited: isUnlimited,
+      dataGB,
+      deprioritization: deprio,
+      hotspot: hotspot || '—',
+      esim,
+      priorityScore: priority||0,
+      estSpeedMbps: null,
+      taxesPct: 0,
+      notes: features? features.split(/,\s*/):[]
+    });
+  }
+  return out;
+}
+
+// ---------------- STATE ----------------
+let mvnoData = parseDelimited(DATA_TSV);
+let sortBy='price';
+const activeFilters = { unlimited:false, hotspot:false };
+
+// ---------------- UI HELPERS ----------------
+function resetFilters(){
+  document.getElementById('carrier').value = 'Verizon';
+  document.getElementById('zip').value = '';
+  document.getElementById('data').value = '30';
+  const cp=document.getElementById('currentPrice'); if(cp) cp.value='';
+  sortBy='price';
+  activeFilters.unlimited=activeFilters.hotspot=false;
+  ['sortPrice','sortSpeed','filtUnlimited','filtHotspot'].forEach(id=>{
+    const el=document.getElementById(id); if(el) el.classList.remove('active');
+  });
+  document.getElementById('sortPrice').classList.add('active');
+  renderCards([]);
+  document.getElementById('countLbl').textContent='0 matches';
+}
+function setSort(mode){
+  sortBy=mode;
+  document.getElementById('sortPrice').classList.toggle('active', mode==='price');
+  document.getElementById('sortSpeed').classList.toggle('active', mode==='speed');
+  runMatch();
+}
+function toggleFilter(key){
+  activeFilters[key]=!activeFilters[key];
+  const id = 'filt'+ key.charAt(0).toUpperCase()+key.slice(1);
+  const el = document.getElementById(id);
+  if(el) el.classList.toggle('active', activeFilters[key]);
+  runMatch();
+}
+function cost12mo(p){ return Math.round((p.price*12) * (1 + (p.taxesPct||0))); }
+function meetsFilters(p){
+  if(activeFilters.unlimited && !p.unlimited) return false;
+  if(activeFilters.hotspot && (!p.hotspot || /^\s*0\b/i.test(p.hotspot))) return false;
+  return true;
+}
+function matchesNeed(p, needGB){
+  if(needGB===Infinity) return p.unlimited || p.dataGB===Infinity;
+  if(p.unlimited) return true;
+  return (p.dataGB||0) >= needGB;
+}
+
+function runMatch(){
+  const carrier = document.getElementById('carrier').value;
+  const needSel = document.getElementById('data').value;
+  const needGB = needSel==='Infinity' ? Infinity : Number(needSel||0);
+
+  let pool = mvnoData.slice();
+
+  if (carrier !== 'Other') {
+    pool = pool.filter(p => p.network === carrier);
+  }
+
+  pool = pool.filter(p => matchesNeed(p, needGB) && meetsFilters(p));
+
+  pool.sort((a,b)=>{
+    if(sortBy==='price') return (a.price||999) - (b.price||999) || cost12mo(a) - cost12mo(b);
+    const sa = (a.priorityScore||0) + (a.unlimited?5:0);
+    const sb = (b.priorityScore||0) + (b.unlimited?5:0);
+    return sb - sa || (a.price||999) - (b.price||999);
+  });
+
+  renderCards(pool);
+  document.getElementById('countLbl').textContent = `${pool.length} match${pool.length===1?'':'es'}`;
+}
+
+function tagColor(text){
+  if(/premium\s*data|deprior/i.test(text)) return 'warn';
+  if(/unlimited/i.test(text)) return 'ok';
+  return '';
+}
+
+function renderCards(list){
+  const cards = document.getElementById('cards');
+  cards.innerHTML='';
+  const current = parseFloat(document.getElementById('currentPrice')?.value||'');
+  const hasCurrent = !isNaN(current) && current>0;
+  if(!list.length){ cards.innerHTML = `<div class="tiny" style="opacity:.85">No matches yet. Try adjusting data or toggling filters.</div>`; return; }
+  list.forEach(p=>{
+    const total = cost12mo(p);
+    const unlimitedTag = p.unlimited ? `<span class="badge">Unlimited data</span>` : `<span class="badge">${p.dataGB||0} GB</span>`;
+    const hotspotTag = `<span class="badge">Hotspot: ${p.hotspot || '—'}</span>`;
+    const deprioTag = `<span class="badge ${tagColor(p.deprioritization)}">${p.deprioritization}</span>`;
+    const esimTag = p.esim ? `<span class="badge">eSIM</span>` : '';
+    const speed = p.estSpeedMbps ? `${p.estSpeedMbps} Mbps est.` : '—';
+    const priority = p.priorityScore ? `${p.priorityScore} GB prem.` : '—';
+
+    let savingsHTML = '';
+    if(hasCurrent){
+      const diff = current - (p.price||0);
+      if(diff>0){
+        const yr = Math.round(diff*12*100)/100;
+        savingsHTML = `<div class=\"ok\" style=\"font-weight:800;margin-top:6px\">Save $${diff.toFixed(2).replace(/\\.00$/,'')}/mo (~$${yr.toFixed(2).replace(/\\.00$/,'')}/yr)</div>`;
+      } else if(diff<0){
+        const more = Math.abs(diff);
+        const yrMore = Math.round(more*12*100)/100;
+        savingsHTML = `<div class=\"danger\" style=\"font-weight:800;margin-top:6px\">+$${more.toFixed(2).replace(/\\.00$/,'')}/mo vs. current (~$${yrMore.toFixed(2).replace(/\\.00$/,'')}/yr)</div>`;
+      }
+    }
+
+    const el = document.createElement('article');
+    el.className='card';
+    el.innerHTML = `
+      <div class="topline">
+        <div>
+          <div class="plan">${p.name}</div>
+          <div class="muted">On ${p.network} towers</div>
+        </div>
+        <div class="net">${p.network}</div>
+      </div>
+      <div class="kpis" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+        <div class="kpi" style="background:#0b1224;border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center"><div class="num price">$${p.price}/mo</div><div class="muted">Base price</div></div>
+        <div class="kpi" style="background:#0b1224;border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center"><div class="num">${speed}</div><div class="muted">Speed</div></div>
+        <div class="kpi" style="background:#0b1224;border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center"><div class="num">${priority}</div><div class="muted">Priority</div></div>
+      </div>
+      ${savingsHTML}
+      <div class="badges">${unlimitedTag}${hotspotTag}${deprioTag}${esimTag}</div>
+      <div class="foot" style="display:flex;gap:10px;align-items:center;">
+        <button class="btn" onclick='showCalc(${JSON.stringify(p.price)}, ${JSON.stringify(p.taxesPct||0)})'>12-mo: $${total}</button>
+        <a class="btn primary" style="flex:1;text-align:center" href="#" onclick="toPartner('${p.carrier_name}');return false;">Switch Now</a>
+      </div>
+      <div class="tiny">${(p.notes||[]).map(n=>`• ${n}`).join(' ')}</div>
+    `;
+    cards.appendChild(el);
+  });
+}
+
+function showCalc(price, taxes){ const est=Math.round(price*12*(1+(taxes||0))); alert(`Estimated 12-month total: $${est}`); }
+function toPartner(carrier){ const link = MVNO_URL[carrier] || `https://www.google.com/search?q=${encodeURIComponent(carrier+' mobile')}`; window.open(link, '_blank','noopener,noreferrer'); }
+function fakeSubscribe(){ const v=document.getElementById('email').value.trim(); const msg=document.getElementById('emailMsg'); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ msg.textContent='Enter a valid email.'; msg.style.color='var(--danger)'; return;} msg.textContent='You’re on the list!'; msg.style.color='var(--ok)'; document.getElementById('email').value=''; }
+
+// -------- DEV TESTS --------
+(function runDevTests(){
+  const out=[]; const log=(ok,msg)=>out.push(`${ok?'✅':'❌'} ${msg}`);
+  try { log(typeof resetFilters==='function','resetFilters is defined'); } catch(e){ log(false,'resetFilters threw when checking'); }
+  try { resetFilters(); log(true,'resetFilters() ran'); } catch(e){ log(false,`resetFilters() error: ${e.message}`); }
+  try { const lbl=document.getElementById('countLbl'); log(lbl && lbl.textContent.includes('0 matches'),'count label resets to 0 matches'); } catch(e){ log(false,'count label check failed'); }
+  try { document.getElementById('carrier').value='Verizon'; document.getElementById('data').value='Infinity'; document.getElementById('currentPrice').value='100'; runMatch(); const hasCards = document.getElementById('cards').children.length>=1; log(hasCards,'runMatch() renders one or more cards'); } catch(e){ log(false,`runMatch() basic render failed: ${e.message}`); }
+  try { const html=document.getElementById('cards').innerHTML; log(/Save \$/i.test(html) || /\+\$/i.test(html),'Savings line appears for at least one plan'); } catch(e){ log(false,'Savings line test failed'); }
+  const box=document.getElementById('testlog'); if(box){ box.textContent = out.join('\n'); document.getElementById('dev-tests').style.display='block'; }
+})();
+
+// init
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  runMatch();
+})();
+</script>
+</body>
+</html>
